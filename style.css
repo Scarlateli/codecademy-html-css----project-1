@@ -1,0 +1,68 @@
+/* ============================================
+   RESET & BASE STYLES
+   ============================================ */
+
+img {
+  display: block;
+  margin: 0;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-bottom: 0;
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+
+/* ============================================
+   HEADER / TITLE
+   ============================================ */
+
+.title {
+  text-align: center;
+  color: khaki;
+  font-size: 100px;
+  font-family: Helvetica;
+  background-image: url('images/pattern.jpeg');
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+/* ============================================
+   SECTION HEADINGS (H2)
+   ============================================ */
+
+h2 {
+  font-family: Helvetica;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
+
+.Brushes {
+  background-color: mediumspringgreen;
+}
+
+.Frames {
+  background-color: lightcoral;
+}
+
+.Paint {
+  background-color: skyblue;
+}
+
+/* ============================================
+   PRICE STYLING
+   ============================================ */
+
+.price {
+  color: blue;
+  font-weight: bold;
+}
